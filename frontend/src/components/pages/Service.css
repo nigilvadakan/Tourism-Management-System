@@ -1,0 +1,146 @@
+/* Page background */
+body {
+  background-color: #e6f0ff; /* faint blue */
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* General container */
+.services-container {
+  min-height: 100vh;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Title */
+.section-title {
+  font-size: 1.8rem;
+  color: #1e3a8a;
+  text-align: center;
+  margin-top: 100px;  /* spacing below navbar */
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Individual card */
+.service-card {
+  background: #fff; /* keep cards white */
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  padding: 25px;
+}
+
+
+
+/* Grid layout for cards */
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Individual card */
+.service-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  padding: 25px;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Card content */
+.card-overlay {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+/* Package name */
+.service-name {
+  color: #1e3a8a;
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+/* Description text */
+.service-intro {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+/* Info sections */
+.service-info {
+  margin-bottom: 10px;
+}
+
+.service-info h4 {
+  color: #1e3a8a;
+  margin-bottom: 4px;
+  font-size: 1.05rem;
+}
+
+.service-info p {
+  color: #444;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Price styling */
+.service-price {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #000;
+  margin: 12px 0;
+  background: #e8f0fe;
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Book button */
+.book-btn {
+  background-color: #2563eb; /* bright blue */
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  align-self: center;
+  margin-top: 10px;
+}
+
+.book-btn:hover {
+  background-color: #1e40af;
+  transform: scale(1.05);
+}
+
+/* No services available text */
+.no-services {
+  color: #666;
+  font-size: 1.1rem;
+  text-align: center;
+  grid-column: 1 / -1;
+  margin-top: 30px;
+}

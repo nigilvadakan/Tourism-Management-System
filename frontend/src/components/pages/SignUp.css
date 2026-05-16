@@ -1,0 +1,76 @@
+/* Signup.css */
+
+.SignUp-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f5f5f5; /* light gray / white page background */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.SignUp-form {
+  background-color: #ffffff; /* white card background */
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  width: 320px;
+  text-align: center;
+}
+
+.SignUp-form h2 {
+  margin-bottom: 0.5rem;
+  color: #000;  /* black heading */
+}
+
+.SignUp-form p {
+  margin-bottom: 1.5rem;
+  color: #333; /* dark gray text */
+  font-size: 0.9rem;
+}
+
+.SignUp-form input {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #000;   /* black text */
+  background-color: #fff;  /* ensure input bg is white */
+}
+
+.SignUp-form input::placeholder {
+  color: #999;         /* placeholder gray */
+  opacity: 1;          
+  font-style: italic;  
+}
+
+.SignUp-form button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  border: none;
+  background-color: #000;  /* black button */
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.SignUp-form button:hover {
+  background-color: #333;  /* dark gray hover */
+}
+
+.SignUp-form .link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.SignUp-form .link a {
+  color: #000;  /* black link text */
+  font-weight: 500;
+  text-decoration: none;
+}
